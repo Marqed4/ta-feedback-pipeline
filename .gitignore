@@ -1,0 +1,19 @@
+# Never commit real student data or course materials
+grades*.json
+!data/sample_grades.json
+*.yml
+*.yaml
+student_*
+*.rar
+*.zip
+exam*/
+homework*/
+*answer*key*
+
+# Generated output
+out/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
