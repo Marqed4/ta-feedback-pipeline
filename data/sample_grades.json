@@ -1,0 +1,1182 @@
+{
+    "SAMPLE_COURSE": {
+        "exam1": [
+            {
+                "MaxScore": 100
+            },
+            {
+                "Name": "Student 01",
+                "Exam": {
+                    "Question1": 13.5,
+                    "Question1_Comment": "Complete answer.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Complete answer.",
+                    "Question3": 20.0,
+                    "Question3_Comment": "Full marks. Clean solution.",
+                    "Question4": 19.5,
+                    "Question4_Comment": "Correct and clearly written.",
+                    "Question5": 12.5,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 9.0,
+                    "Question6_Comment": "Good start. Check the loop bounds."
+                }
+            },
+            {
+                "Name": "Student 02",
+                "Exam": {
+                    "Question1": 10.5,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Correct and clearly written.",
+                    "Question3": 16.0,
+                    "Question3_Comment": "Right idea, but a step is missing.",
+                    "Question4": 3.5,
+                    "Question4_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question5": 12.5,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 9.5,
+                    "Question6_Comment": "Right idea, but a step is missing."
+                }
+            },
+            {
+                "Name": "Student 03",
+                "Exam": {
+                    "Question1": 15.0,
+                    "Question1_Comment": "Full marks. Clean solution.",
+                    "Question2": 5.5,
+                    "Question2_Comment": "Review this topic and try a smaller example first.",
+                    "Question3": 16.0,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 14.5,
+                    "Question4_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question5": 14.0,
+                    "Question5_Comment": "Complete answer.",
+                    "Question6": 8.5,
+                    "Question6_Comment": "Right idea, but a step is missing."
+                }
+            },
+            {
+                "Name": "Student 04",
+                "Exam": {
+                    "Question1": 8.0,
+                    "Question1_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question2": 13.0,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 18.5,
+                    "Question3_Comment": "Complete answer.",
+                    "Question4": 12.5,
+                    "Question4_Comment": "Right idea, but a step is missing.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Correct and clearly written.",
+                    "Question6": 14.5,
+                    "Question6_Comment": "Complete answer."
+                }
+            },
+            {
+                "Name": "Student 05",
+                "Exam": {
+                    "Question1": 6.5,
+                    "Question1_Comment": "Review this topic and try a smaller example first.",
+                    "Question2": 11.5,
+                    "Question2_Comment": "Right idea, but a step is missing.",
+                    "Question3": 17.5,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 15.5,
+                    "Question4_Comment": "Right idea, but a step is missing.",
+                    "Question5": 12.0,
+                    "Question5_Comment": "Good start. Check the loop bounds.",
+                    "Question6": 10.5,
+                    "Question6_Comment": "Right idea, but a step is missing."
+                }
+            },
+            {
+                "Name": "Student 06",
+                "Exam": {
+                    "Question1": 12.5,
+                    "Question1_Comment": "Right idea, but a step is missing.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Full marks. Clean solution.",
+                    "Question3": 17.0,
+                    "Question3_Comment": "Right idea, but a step is missing.",
+                    "Question4": 13.5,
+                    "Question4_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Correct and clearly written.",
+                    "Question6": 15.0,
+                    "Question6_Comment": "Correct and clearly written."
+                }
+            },
+            {
+                "Name": "Student 07",
+                "Exam": {
+                    "Question1": 11.5,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Complete answer.",
+                    "Question3": 15.5,
+                    "Question3_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question4": 13.0,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 12.0,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 13.0,
+                    "Question6_Comment": "Right idea, but a step is missing."
+                }
+            },
+            {
+                "Name": "Student 08",
+                "Exam": {
+                    "Question1": 3.5,
+                    "Question1_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question2": 10.5,
+                    "Question2_Comment": "Good start. Check the loop bounds.",
+                    "Question3": 10.0,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 16.0,
+                    "Question4_Comment": "Right idea, but a step is missing.",
+                    "Question5": 9.5,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 6.5,
+                    "Question6_Comment": "Key concept missing. See the course notes."
+                }
+            },
+            {
+                "Name": "Student 09",
+                "Exam": {
+                    "Question1": 15.0,
+                    "Question1_Comment": "Correct and clearly written.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Correct and clearly written.",
+                    "Question3": 19.0,
+                    "Question3_Comment": "Correct and clearly written.",
+                    "Question4": 19.0,
+                    "Question4_Comment": "Complete answer.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Full marks. Clean solution.",
+                    "Question6": 13.0,
+                    "Question6_Comment": "Logic is mostly correct with a small mistake."
+                }
+            },
+            {
+                "Name": "Student 10",
+                "Exam": {
+                    "Question1": 11.5,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Full marks. Clean solution.",
+                    "Question3": 20.0,
+                    "Question3_Comment": "Correct and clearly written.",
+                    "Question4": 18.5,
+                    "Question4_Comment": "Full marks. Clean solution.",
+                    "Question5": 13.5,
+                    "Question5_Comment": "Complete answer.",
+                    "Question6": 15.0,
+                    "Question6_Comment": "Complete answer."
+                }
+            },
+            {
+                "Name": "Student 11",
+                "Exam": {
+                    "Question1": 10.5,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Correct and clearly written.",
+                    "Question3": 14.0,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 19.5,
+                    "Question4_Comment": "Correct and clearly written.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Correct and clearly written.",
+                    "Question6": 14.5,
+                    "Question6_Comment": "Full marks. Clean solution."
+                }
+            },
+            {
+                "Name": "Student 12",
+                "Exam": {
+                    "Question1": 11.0,
+                    "Question1_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question2": 9.5,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 12.5,
+                    "Question3_Comment": "Right idea, but a step is missing.",
+                    "Question4": 16.5,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 13.0,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 6.5,
+                    "Question6_Comment": "Review this topic and try a smaller example first."
+                }
+            },
+            {
+                "Name": "Student 13",
+                "Exam": {
+                    "Question1": 8.5,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 7.0,
+                    "Question2_Comment": "Review this topic and try a smaller example first.",
+                    "Question3": 17.0,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 12.5,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 3.5,
+                    "Question5_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question6": 7.0,
+                    "Question6_Comment": "Review this topic and try a smaller example first."
+                }
+            },
+            {
+                "Name": "Student 14",
+                "Exam": {
+                    "Question1": 5.5,
+                    "Question1_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question2": 7.5,
+                    "Question2_Comment": "Good start. Check the loop bounds.",
+                    "Question3": 10.0,
+                    "Question3_Comment": "Right idea, but a step is missing.",
+                    "Question4": 12.0,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 9.5,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 7.5,
+                    "Question6_Comment": "Good start. Check the loop bounds."
+                }
+            },
+            {
+                "Name": "Student 15",
+                "Exam": {
+                    "Question1": 13.0,
+                    "Question1_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question2": 6.5,
+                    "Question2_Comment": "Key concept missing. See the course notes.",
+                    "Question3": 15.5,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 7.5,
+                    "Question4_Comment": "Key concept missing. See the course notes.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Full marks. Clean solution.",
+                    "Question6": 10.5,
+                    "Question6_Comment": "Right idea, but a step is missing."
+                }
+            },
+            {
+                "Name": "Student 16",
+                "Exam": {
+                    "Question1": 8.5,
+                    "Question1_Comment": "Right idea, but a step is missing.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Complete answer.",
+                    "Question3": 19.0,
+                    "Question3_Comment": "Full marks. Clean solution.",
+                    "Question4": 15.5,
+                    "Question4_Comment": "Right idea, but a step is missing.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Complete answer.",
+                    "Question6": 13.0,
+                    "Question6_Comment": "Good start. Check the loop bounds."
+                }
+            },
+            {
+                "Name": "Student 17",
+                "Exam": {
+                    "Question1": 7.0,
+                    "Question1_Comment": "Key concept missing. See the course notes.",
+                    "Question2": 7.5,
+                    "Question2_Comment": "Right idea, but a step is missing.",
+                    "Question3": 12.0,
+                    "Question3_Comment": "Right idea, but a step is missing.",
+                    "Question4": 14.0,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 10.5,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 10.5,
+                    "Question6_Comment": "Good start. Check the loop bounds."
+                }
+            },
+            {
+                "Name": "Student 18",
+                "Exam": {
+                    "Question1": 15.0,
+                    "Question1_Comment": "Correct and clearly written.",
+                    "Question2": 14.0,
+                    "Question2_Comment": "Correct and clearly written.",
+                    "Question3": 15.0,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 20.0,
+                    "Question4_Comment": "Correct and clearly written.",
+                    "Question5": 14.5,
+                    "Question5_Comment": "Correct and clearly written.",
+                    "Question6": 9.5,
+                    "Question6_Comment": "Logic is mostly correct with a small mistake."
+                }
+            },
+            {
+                "Name": "Student 19",
+                "Exam": {
+                    "Question1": 14.0,
+                    "Question1_Comment": "Correct and clearly written.",
+                    "Question2": 8.5,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 13.5,
+                    "Question3_Comment": "Right idea, but a step is missing.",
+                    "Question4": 19.0,
+                    "Question4_Comment": "Complete answer.",
+                    "Question5": 11.5,
+                    "Question5_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question6": 6.0,
+                    "Question6_Comment": "Key concept missing. See the course notes."
+                }
+            },
+            {
+                "Name": "Student 20",
+                "Exam": {
+                    "Question1": 9.5,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 9.5,
+                    "Question2_Comment": "Right idea, but a step is missing.",
+                    "Question3": 16.5,
+                    "Question3_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question4": 8.5,
+                    "Question4_Comment": "Review this topic and try a smaller example first.",
+                    "Question5": 12.5,
+                    "Question5_Comment": "Good start. Check the loop bounds.",
+                    "Question6": 1.5,
+                    "Question6_Comment": "Attempted, but the approach does not solve the problem."
+                }
+            },
+            {
+                "Name": "Student 21",
+                "Exam": {
+                    "Question1": 8.0,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 11.5,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 14.0,
+                    "Question3_Comment": "Right idea, but a step is missing.",
+                    "Question4": 9.5,
+                    "Question4_Comment": "Review this topic and try a smaller example first.",
+                    "Question5": 10.0,
+                    "Question5_Comment": "Good start. Check the loop bounds.",
+                    "Question6": 14.5,
+                    "Question6_Comment": "Complete answer."
+                }
+            },
+            {
+                "Name": "Student 22",
+                "Exam": {
+                    "Question1": 15.0,
+                    "Question1_Comment": "Correct and clearly written.",
+                    "Question2": 8.5,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 19.0,
+                    "Question3_Comment": "Complete answer.",
+                    "Question4": 12.5,
+                    "Question4_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Full marks. Clean solution.",
+                    "Question6": 12.0,
+                    "Question6_Comment": "Good start. Check the loop bounds."
+                }
+            },
+            {
+                "Name": "Student 23",
+                "Exam": {
+                    "Question1": 12.5,
+                    "Question1_Comment": "Right idea, but a step is missing.",
+                    "Question2": 8.0,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 14.0,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 15.5,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 10.5,
+                    "Question5_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question6": 8.5,
+                    "Question6_Comment": "Logic is mostly correct with a small mistake."
+                }
+            },
+            {
+                "Name": "Student 24",
+                "Exam": {
+                    "Question1": 14.0,
+                    "Question1_Comment": "Complete answer.",
+                    "Question2": 10.0,
+                    "Question2_Comment": "Good start. Check the loop bounds.",
+                    "Question3": 20.0,
+                    "Question3_Comment": "Correct and clearly written.",
+                    "Question4": 9.5,
+                    "Question4_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question5": 6.5,
+                    "Question5_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question6": 5.0,
+                    "Question6_Comment": "Key concept missing. See the course notes."
+                }
+            },
+            {
+                "Name": "Student 25",
+                "Exam": {
+                    "Question1": 9.0,
+                    "Question1_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question2": 12.0,
+                    "Question2_Comment": "Good start. Check the loop bounds.",
+                    "Question3": 15.0,
+                    "Question3_Comment": "Right idea, but a step is missing.",
+                    "Question4": 11.0,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 9.5,
+                    "Question5_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question6": 15.0,
+                    "Question6_Comment": "Complete answer."
+                }
+            },
+            {
+                "Name": "Student 26",
+                "Exam": {
+                    "Question1": 9.0,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 5.0,
+                    "Question2_Comment": "Key concept missing. See the course notes.",
+                    "Question3": 12.5,
+                    "Question3_Comment": "Right idea, but a step is missing.",
+                    "Question4": 9.0,
+                    "Question4_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question5": 11.5,
+                    "Question5_Comment": "Good start. Check the loop bounds.",
+                    "Question6": 9.0,
+                    "Question6_Comment": "Logic is mostly correct with a small mistake."
+                }
+            },
+            {
+                "Name": "Student 27",
+                "Exam": {
+                    "Question1": 11.5,
+                    "Question1_Comment": "Right idea, but a step is missing.",
+                    "Question2": 11.0,
+                    "Question2_Comment": "Right idea, but a step is missing.",
+                    "Question3": 5.0,
+                    "Question3_Comment": "Key concept missing. See the course notes.",
+                    "Question4": 12.5,
+                    "Question4_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question5": 11.0,
+                    "Question5_Comment": "Good start. Check the loop bounds.",
+                    "Question6": 11.5,
+                    "Question6_Comment": "Right idea, but a step is missing."
+                }
+            },
+            {
+                "Name": "Student 28",
+                "Exam": {
+                    "Question1": 13.5,
+                    "Question1_Comment": "Correct and clearly written.",
+                    "Question2": 10.5,
+                    "Question2_Comment": "Good start. Check the loop bounds.",
+                    "Question3": 16.0,
+                    "Question3_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question4": 20.0,
+                    "Question4_Comment": "Complete answer.",
+                    "Question5": 12.0,
+                    "Question5_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question6": 14.5,
+                    "Question6_Comment": "Full marks. Clean solution."
+                }
+            },
+            {
+                "Name": "Student 29",
+                "Exam": {
+                    "Question1": 7.0,
+                    "Question1_Comment": "Review this topic and try a smaller example first.",
+                    "Question2": 7.0,
+                    "Question2_Comment": "Key concept missing. See the course notes.",
+                    "Question3": 11.5,
+                    "Question3_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question4": 10.5,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 6.5,
+                    "Question5_Comment": "Key concept missing. See the course notes.",
+                    "Question6": 8.0,
+                    "Question6_Comment": "Logic is mostly correct with a small mistake."
+                }
+            },
+            {
+                "Name": "Student 30",
+                "Exam": {
+                    "Question1": 14.5,
+                    "Question1_Comment": "Full marks. Clean solution.",
+                    "Question2": 11.5,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 17.5,
+                    "Question3_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question4": 20.0,
+                    "Question4_Comment": "Full marks. Clean solution.",
+                    "Question5": 14.5,
+                    "Question5_Comment": "Full marks. Clean solution.",
+                    "Question6": 6.5,
+                    "Question6_Comment": "Key concept missing. See the course notes."
+                }
+            },
+            {
+                "Name": "Student 31",
+                "Exam": {
+                    "Question1": 13.5,
+                    "Question1_Comment": "Full marks. Clean solution.",
+                    "Question2": 8.5,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 20.0,
+                    "Question3_Comment": "Complete answer.",
+                    "Question4": 13.5,
+                    "Question4_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question5": 10.0,
+                    "Question5_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question6": 8.5,
+                    "Question6_Comment": "Logic is mostly correct with a small mistake."
+                }
+            },
+            {
+                "Name": "Student 32",
+                "Exam": {
+                    "Question1": 14.5,
+                    "Question1_Comment": "Complete answer.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Correct and clearly written.",
+                    "Question3": 16.0,
+                    "Question3_Comment": "Right idea, but a step is missing.",
+                    "Question4": 17.5,
+                    "Question4_Comment": "Right idea, but a step is missing.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Correct and clearly written.",
+                    "Question6": 15.0,
+                    "Question6_Comment": "Correct and clearly written."
+                }
+            },
+            {
+                "Name": "Student 33",
+                "Exam": {
+                    "Question1": 14.0,
+                    "Question1_Comment": "Complete answer.",
+                    "Question2": 3.5,
+                    "Question2_Comment": "Key concept missing. See the course notes.",
+                    "Question3": 14.0,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 20.0,
+                    "Question4_Comment": "Full marks. Clean solution.",
+                    "Question5": 9.0,
+                    "Question5_Comment": "Good start. Check the loop bounds.",
+                    "Question6": 11.5,
+                    "Question6_Comment": "Good start. Check the loop bounds."
+                }
+            },
+            {
+                "Name": "Student 34",
+                "Exam": {
+                    "Question1": 8.5,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Correct and clearly written.",
+                    "Question3": 18.0,
+                    "Question3_Comment": "Correct and clearly written.",
+                    "Question4": 15.0,
+                    "Question4_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question5": 11.0,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 15.0,
+                    "Question6_Comment": "Correct and clearly written."
+                }
+            },
+            {
+                "Name": "Student 35",
+                "Exam": {
+                    "Question1": 6.0,
+                    "Question1_Comment": "Review this topic and try a smaller example first.",
+                    "Question2": 10.0,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 7.0,
+                    "Question3_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question4": 9.5,
+                    "Question4_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question5": 7.0,
+                    "Question5_Comment": "Key concept missing. See the course notes.",
+                    "Question6": 9.5,
+                    "Question6_Comment": "Logic is mostly correct with a small mistake."
+                }
+            },
+            {
+                "Name": "Student 36",
+                "Exam": {
+                    "Question1": 7.0,
+                    "Question1_Comment": "Key concept missing. See the course notes.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Full marks. Clean solution.",
+                    "Question3": 12.0,
+                    "Question3_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question4": 14.5,
+                    "Question4_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question5": 6.0,
+                    "Question5_Comment": "Review this topic and try a smaller example first.",
+                    "Question6": 7.0,
+                    "Question6_Comment": "Review this topic and try a smaller example first."
+                }
+            },
+            {
+                "Name": "Student 37",
+                "Exam": {
+                    "Question1": 14.5,
+                    "Question1_Comment": "Correct and clearly written.",
+                    "Question2": 12.5,
+                    "Question2_Comment": "Good start. Check the loop bounds.",
+                    "Question3": 20.0,
+                    "Question3_Comment": "Correct and clearly written.",
+                    "Question4": 14.0,
+                    "Question4_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question5": 12.5,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 9.5,
+                    "Question6_Comment": "Logic is mostly correct with a small mistake."
+                }
+            },
+            {
+                "Name": "Student 38",
+                "Exam": {
+                    "Question1": 5.5,
+                    "Question1_Comment": "Review this topic and try a smaller example first.",
+                    "Question2": 6.5,
+                    "Question2_Comment": "Key concept missing. See the course notes.",
+                    "Question3": 11.0,
+                    "Question3_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question4": 13.0,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 12.0,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 3.0,
+                    "Question6_Comment": "Attempted, but the approach does not solve the problem."
+                }
+            },
+            {
+                "Name": "Student 39",
+                "Exam": {
+                    "Question1": 7.0,
+                    "Question1_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question2": 9.0,
+                    "Question2_Comment": "Right idea, but a step is missing.",
+                    "Question3": 7.0,
+                    "Question3_Comment": "Key concept missing. See the course notes.",
+                    "Question4": 8.0,
+                    "Question4_Comment": "Review this topic and try a smaller example first.",
+                    "Question5": 10.0,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 4.5,
+                    "Question6_Comment": "Attempted, but the approach does not solve the problem."
+                }
+            },
+            {
+                "Name": "Student 40",
+                "Exam": {
+                    "Question1": 5.0,
+                    "Question1_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question2": 2.0,
+                    "Question2_Comment": "Review this topic and try a smaller example first.",
+                    "Question3": 13.0,
+                    "Question3_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question4": 15.0,
+                    "Question4_Comment": "Right idea, but a step is missing.",
+                    "Question5": 12.5,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 10.5,
+                    "Question6_Comment": "Good start. Check the loop bounds."
+                }
+            },
+            {
+                "Name": "Student 41",
+                "Exam": {
+                    "Question1": 12.0,
+                    "Question1_Comment": "Right idea, but a step is missing.",
+                    "Question2": 12.5,
+                    "Question2_Comment": "Good start. Check the loop bounds.",
+                    "Question3": 14.0,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 17.5,
+                    "Question4_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Full marks. Clean solution.",
+                    "Question6": 13.0,
+                    "Question6_Comment": "Good start. Check the loop bounds."
+                }
+            },
+            {
+                "Name": "Student 42",
+                "Exam": {
+                    "Question1": 6.5,
+                    "Question1_Comment": "Review this topic and try a smaller example first.",
+                    "Question2": 10.5,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 16.5,
+                    "Question3_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question4": 13.5,
+                    "Question4_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question5": 12.5,
+                    "Question5_Comment": "Good start. Check the loop bounds.",
+                    "Question6": 13.0,
+                    "Question6_Comment": "Logic is mostly correct with a small mistake."
+                }
+            },
+            {
+                "Name": "Student 43",
+                "Exam": {
+                    "Question1": 10.0,
+                    "Question1_Comment": "Right idea, but a step is missing.",
+                    "Question2": 14.5,
+                    "Question2_Comment": "Complete answer.",
+                    "Question3": 20.0,
+                    "Question3_Comment": "Complete answer.",
+                    "Question4": 19.0,
+                    "Question4_Comment": "Complete answer.",
+                    "Question5": 13.0,
+                    "Question5_Comment": "Good start. Check the loop bounds.",
+                    "Question6": 13.5,
+                    "Question6_Comment": "Full marks. Clean solution."
+                }
+            },
+            {
+                "Name": "Student 44",
+                "Exam": {
+                    "Question1": 9.5,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 11.0,
+                    "Question2_Comment": "Right idea, but a step is missing.",
+                    "Question3": 12.5,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 10.0,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 9.0,
+                    "Question5_Comment": "Good start. Check the loop bounds.",
+                    "Question6": 15.0,
+                    "Question6_Comment": "Correct and clearly written."
+                }
+            },
+            {
+                "Name": "Student 45",
+                "Exam": {
+                    "Question1": 12.5,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Full marks. Clean solution.",
+                    "Question3": 20.0,
+                    "Question3_Comment": "Correct and clearly written.",
+                    "Question4": 17.5,
+                    "Question4_Comment": "Right idea, but a step is missing.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Full marks. Clean solution.",
+                    "Question6": 9.5,
+                    "Question6_Comment": "Logic is mostly correct with a small mistake."
+                }
+            },
+            {
+                "Name": "Student 46",
+                "Exam": {
+                    "Question1": 11.5,
+                    "Question1_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question2": 12.5,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 10.0,
+                    "Question3_Comment": "Right idea, but a step is missing.",
+                    "Question4": 16.5,
+                    "Question4_Comment": "Right idea, but a step is missing.",
+                    "Question5": 10.0,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 15.0,
+                    "Question6_Comment": "Complete answer."
+                }
+            },
+            {
+                "Name": "Student 47",
+                "Exam": {
+                    "Question1": 9.0,
+                    "Question1_Comment": "Right idea, but a step is missing.",
+                    "Question2": 13.0,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 17.0,
+                    "Question3_Comment": "Right idea, but a step is missing.",
+                    "Question4": 20.0,
+                    "Question4_Comment": "Complete answer.",
+                    "Question5": 14.0,
+                    "Question5_Comment": "Full marks. Clean solution.",
+                    "Question6": 15.0,
+                    "Question6_Comment": "Correct and clearly written."
+                }
+            },
+            {
+                "Name": "Student 48",
+                "Exam": {
+                    "Question1": 11.0,
+                    "Question1_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Full marks. Clean solution.",
+                    "Question3": 19.0,
+                    "Question3_Comment": "Full marks. Clean solution.",
+                    "Question4": 17.5,
+                    "Question4_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question5": 9.5,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 14.0,
+                    "Question6_Comment": "Full marks. Clean solution."
+                }
+            },
+            {
+                "Name": "Student 49",
+                "Exam": {
+                    "Question1": 9.5,
+                    "Question1_Comment": "Right idea, but a step is missing.",
+                    "Question2": 7.5,
+                    "Question2_Comment": "Good start. Check the loop bounds.",
+                    "Question3": 10.0,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 6.0,
+                    "Question4_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question5": 14.0,
+                    "Question5_Comment": "Full marks. Clean solution.",
+                    "Question6": 14.5,
+                    "Question6_Comment": "Complete answer."
+                }
+            },
+            {
+                "Name": "Student 50",
+                "Exam": {
+                    "Question1": 9.0,
+                    "Question1_Comment": "Right idea, but a step is missing.",
+                    "Question2": 9.0,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 19.5,
+                    "Question3_Comment": "Correct and clearly written.",
+                    "Question4": 13.0,
+                    "Question4_Comment": "Right idea, but a step is missing.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Correct and clearly written.",
+                    "Question6": 11.5,
+                    "Question6_Comment": "Logic is mostly correct with a small mistake."
+                }
+            },
+            {
+                "Name": "Student 51",
+                "Exam": {
+                    "Question1": 10.5,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Complete answer.",
+                    "Question3": 20.0,
+                    "Question3_Comment": "Complete answer.",
+                    "Question4": 18.5,
+                    "Question4_Comment": "Full marks. Clean solution.",
+                    "Question5": 10.0,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 14.0,
+                    "Question6_Comment": "Full marks. Clean solution."
+                }
+            },
+            {
+                "Name": "Student 52",
+                "Exam": {
+                    "Question1": 13.0,
+                    "Question1_Comment": "Right idea, but a step is missing.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Full marks. Clean solution.",
+                    "Question3": 13.5,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 18.0,
+                    "Question4_Comment": "Complete answer.",
+                    "Question5": 14.5,
+                    "Question5_Comment": "Full marks. Clean solution.",
+                    "Question6": 10.0,
+                    "Question6_Comment": "Good start. Check the loop bounds."
+                }
+            },
+            {
+                "Name": "Student 53",
+                "Exam": {
+                    "Question1": 7.5,
+                    "Question1_Comment": "Right idea, but a step is missing.",
+                    "Question2": 5.0,
+                    "Question2_Comment": "Review this topic and try a smaller example first.",
+                    "Question3": 16.0,
+                    "Question3_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question4": 4.0,
+                    "Question4_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question5": 4.5,
+                    "Question5_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question6": 7.5,
+                    "Question6_Comment": "Logic is mostly correct with a small mistake."
+                }
+            },
+            {
+                "Name": "Student 54",
+                "Exam": {
+                    "Question1": 7.5,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 5.0,
+                    "Question2_Comment": "Review this topic and try a smaller example first.",
+                    "Question3": 10.0,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 13.5,
+                    "Question4_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question5": 13.0,
+                    "Question5_Comment": "Good start. Check the loop bounds.",
+                    "Question6": 10.5,
+                    "Question6_Comment": "Good start. Check the loop bounds."
+                }
+            },
+            {
+                "Name": "Student 55",
+                "Exam": {
+                    "Question1": 11.0,
+                    "Question1_Comment": "Right idea, but a step is missing.",
+                    "Question2": 7.5,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 15.0,
+                    "Question3_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question4": 18.0,
+                    "Question4_Comment": "Complete answer.",
+                    "Question5": 13.0,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 6.5,
+                    "Question6_Comment": "Key concept missing. See the course notes."
+                }
+            },
+            {
+                "Name": "Student 56",
+                "Exam": {
+                    "Question1": 7.5,
+                    "Question1_Comment": "Right idea, but a step is missing.",
+                    "Question2": 4.0,
+                    "Question2_Comment": "Review this topic and try a smaller example first.",
+                    "Question3": 5.0,
+                    "Question3_Comment": "Review this topic and try a smaller example first.",
+                    "Question4": 12.0,
+                    "Question4_Comment": "Right idea, but a step is missing.",
+                    "Question5": 6.0,
+                    "Question5_Comment": "Review this topic and try a smaller example first.",
+                    "Question6": 7.5,
+                    "Question6_Comment": "Right idea, but a step is missing."
+                }
+            },
+            {
+                "Name": "Student 57",
+                "Exam": {
+                    "Question1": 14.5,
+                    "Question1_Comment": "Full marks. Clean solution.",
+                    "Question2": 7.0,
+                    "Question2_Comment": "Key concept missing. See the course notes.",
+                    "Question3": 15.5,
+                    "Question3_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question4": 15.5,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Full marks. Clean solution.",
+                    "Question6": 15.0,
+                    "Question6_Comment": "Complete answer."
+                }
+            },
+            {
+                "Name": "Student 58",
+                "Exam": {
+                    "Question1": 15.0,
+                    "Question1_Comment": "Full marks. Clean solution.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Full marks. Clean solution.",
+                    "Question3": 20.0,
+                    "Question3_Comment": "Full marks. Clean solution.",
+                    "Question4": 20.0,
+                    "Question4_Comment": "Full marks. Clean solution.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Full marks. Clean solution.",
+                    "Question6": 10.5,
+                    "Question6_Comment": "Logic is mostly correct with a small mistake."
+                }
+            },
+            {
+                "Name": "Student 59",
+                "Exam": {
+                    "Question1": 5.5,
+                    "Question1_Comment": "Key concept missing. See the course notes.",
+                    "Question2": 15.0,
+                    "Question2_Comment": "Correct and clearly written.",
+                    "Question3": 19.0,
+                    "Question3_Comment": "Complete answer.",
+                    "Question4": 12.5,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Correct and clearly written.",
+                    "Question6": 9.5,
+                    "Question6_Comment": "Good start. Check the loop bounds."
+                }
+            },
+            {
+                "Name": "Student 60",
+                "Exam": {
+                    "Question1": 7.0,
+                    "Question1_Comment": "Key concept missing. See the course notes.",
+                    "Question2": 11.5,
+                    "Question2_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question3": 12.5,
+                    "Question3_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question4": 10.0,
+                    "Question4_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question5": 14.0,
+                    "Question5_Comment": "Complete answer.",
+                    "Question6": 4.5,
+                    "Question6_Comment": "Attempted, but the approach does not solve the problem."
+                }
+            },
+            {
+                "Name": "Student 61",
+                "Exam": {
+                    "Question1": 9.5,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 14.5,
+                    "Question2_Comment": "Full marks. Clean solution.",
+                    "Question3": 20.0,
+                    "Question3_Comment": "Complete answer.",
+                    "Question4": 17.0,
+                    "Question4_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question5": 11.0,
+                    "Question5_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question6": 15.0,
+                    "Question6_Comment": "Full marks. Clean solution."
+                }
+            },
+            {
+                "Name": "Student 62",
+                "Exam": {
+                    "Question1": 9.5,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 12.0,
+                    "Question2_Comment": "Right idea, but a step is missing.",
+                    "Question3": 11.5,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 17.0,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 5.0,
+                    "Question5_Comment": "Review this topic and try a smaller example first.",
+                    "Question6": 5.0,
+                    "Question6_Comment": "Key concept missing. See the course notes."
+                }
+            },
+            {
+                "Name": "Student 63",
+                "Exam": {
+                    "Question1": 13.0,
+                    "Question1_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question2": 13.5,
+                    "Question2_Comment": "Full marks. Clean solution.",
+                    "Question3": 18.5,
+                    "Question3_Comment": "Full marks. Clean solution.",
+                    "Question4": 20.0,
+                    "Question4_Comment": "Full marks. Clean solution.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Complete answer.",
+                    "Question6": 14.5,
+                    "Question6_Comment": "Complete answer."
+                }
+            },
+            {
+                "Name": "Student 64",
+                "Exam": {
+                    "Question1": 15.0,
+                    "Question1_Comment": "Full marks. Clean solution.",
+                    "Question2": 14.5,
+                    "Question2_Comment": "Complete answer.",
+                    "Question3": 20.0,
+                    "Question3_Comment": "Complete answer.",
+                    "Question4": 20.0,
+                    "Question4_Comment": "Complete answer.",
+                    "Question5": 15.0,
+                    "Question5_Comment": "Full marks. Clean solution.",
+                    "Question6": 15.0,
+                    "Question6_Comment": "Complete answer."
+                }
+            },
+            {
+                "Name": "Student 65",
+                "Exam": {
+                    "Question1": 13.0,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 7.5,
+                    "Question2_Comment": "Right idea, but a step is missing.",
+                    "Question3": 5.5,
+                    "Question3_Comment": "Key concept missing. See the course notes.",
+                    "Question4": 13.0,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 7.0,
+                    "Question5_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question6": 9.5,
+                    "Question6_Comment": "Logic is mostly correct with a small mistake."
+                }
+            },
+            {
+                "Name": "Student 66",
+                "Exam": {
+                    "Question1": 14.5,
+                    "Question1_Comment": "Complete answer.",
+                    "Question2": 14.5,
+                    "Question2_Comment": "Complete answer.",
+                    "Question3": 10.5,
+                    "Question3_Comment": "Good start. Check the loop bounds.",
+                    "Question4": 9.0,
+                    "Question4_Comment": "Key concept missing. See the course notes.",
+                    "Question5": 11.0,
+                    "Question5_Comment": "Good start. Check the loop bounds.",
+                    "Question6": 5.0,
+                    "Question6_Comment": "Attempted, but the approach does not solve the problem."
+                }
+            },
+            {
+                "Name": "Student 67",
+                "Exam": {
+                    "Question1": 8.0,
+                    "Question1_Comment": "Good start. Check the loop bounds.",
+                    "Question2": 7.0,
+                    "Question2_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question3": 11.0,
+                    "Question3_Comment": "Logic is mostly correct with a small mistake.",
+                    "Question4": 8.5,
+                    "Question4_Comment": "Key concept missing. See the course notes.",
+                    "Question5": 8.5,
+                    "Question5_Comment": "Good start. Check the loop bounds.",
+                    "Question6": 6.0,
+                    "Question6_Comment": "Attempted, but the approach does not solve the problem."
+                }
+            },
+            {
+                "Name": "Student 68",
+                "Exam": {
+                    "Question1": 15.0,
+                    "Question1_Comment": "Complete answer.",
+                    "Question2": 13.0,
+                    "Question2_Comment": "Right idea, but a step is missing.",
+                    "Question3": 20.0,
+                    "Question3_Comment": "Complete answer.",
+                    "Question4": 17.0,
+                    "Question4_Comment": "Good start. Check the loop bounds.",
+                    "Question5": 7.5,
+                    "Question5_Comment": "Good start. Check the loop bounds.",
+                    "Question6": 15.0,
+                    "Question6_Comment": "Correct and clearly written."
+                }
+            },
+            {
+                "Name": "Student 69",
+                "Exam": {
+                    "Question1": 8.5,
+                    "Question1_Comment": "Right idea, but a step is missing.",
+                    "Question2": 12.5,
+                    "Question2_Comment": "Good start. Check the loop bounds.",
+                    "Question3": 8.5,
+                    "Question3_Comment": "Attempted, but the approach does not solve the problem.",
+                    "Question4": 7.0,
+                    "Question4_Comment": "Key concept missing. See the course notes.",
+                    "Question5": 12.5,
+                    "Question5_Comment": "Right idea, but a step is missing.",
+                    "Question6": 3.5,
+                    "Question6_Comment": "Review this topic and try a smaller example first."
+                }
+            }
+        ]
+    }
+}
