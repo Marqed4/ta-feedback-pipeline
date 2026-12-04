@@ -122,3 +122,7 @@ In the original project, the model worked via Hermes, the program that runs
 the model and its tooling, and Qwen 3.5 created the drafts. This code works
 with any server implementing the OpenAI-style chat completions API on
 localhost. Use whichever local model you wish.
+
+## Co-author
+
+Qwen 3.5B is credited as co-author for the drafting work in the original project.
