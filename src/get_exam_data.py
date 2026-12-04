@@ -65,6 +65,7 @@ class GetExamData:
     def _score_report(self, exam_entries: list[dict[str, Any]]) -> dict[str, Any]:
         # The first entry holds exam-level settings. Every later entry is a student.
         max_score = exam_entries[0].get("MaxScore", self.max_score)
+        declared_max = exam_entries[0].get("QuestionMax", {})
         student_entries = exam_entries[1:]
 
         question_scores: dict[str, list[float]] = {}
@@ -98,8 +99,12 @@ class GetExamData:
                 }
             )
 
+        missing = [q for q in question_scores if q not in declared_max]
+        if missing:
+            raise ValueError(f"QuestionMax is missing a value for: {', '.join(missing)}")
+
         question_stats = {
-            question: {"AverageScore": round(mean(values), 2), "OutOf": max(values)}
+            question: {"AverageScore": round(mean(values), 2), "OutOf": declared_max[question]}
             for question, values in question_scores.items()
         }
 
