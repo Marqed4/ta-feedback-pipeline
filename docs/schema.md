@@ -6,7 +6,7 @@
 {
   "COURSE_NAME": {
     "exam1": [
-      { "MaxScore": 100 },
+      { "MaxScore": 100, "QuestionMax": { "Question1": 15, "Question2": 15 } },
       {
         "Name": "Student 01",
         "Exam": {
@@ -25,7 +25,7 @@
 |-------|-------|------|---------|
 | top | course name | object key | One entry per course |
 | course | exam name | object key | One list per exam |
-| exam list | first item | object | Exam settings. Currently only `MaxScore` |
+| exam list | first item | object | Exam settings: `MaxScore` and `QuestionMax` (points available on each question) |
 | exam list | later items | object | One per student |
 | student | `Name` | string | A label. In this repo it is always a made-up "Student NN" |
 | student | `Exam` | object | Scores and comments, keyed by question |
@@ -54,5 +54,6 @@ Any key ending in `_Comment` is treated as text. Every other numeric key is trea
 }
 ```
 
-`QuestionStats.OutOf` is the highest score seen on that question. It is used as
-the question's maximum when building prompts.
+`QuestionStats.OutOf` is the question's maximum from `QuestionMax`. It is used
+when building prompts. The report fails with an error if a scored question has no
+maximum.

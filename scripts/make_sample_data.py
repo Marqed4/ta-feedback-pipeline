@@ -52,7 +52,7 @@ def make_student(index: int) -> dict:
 
 
 def main() -> None:
-    entries = [{"MaxScore": 100}] + [make_student(i) for i in range(1, STUDENT_COUNT + 1)]
+    entries = [{"MaxScore": 100, "QuestionMax": QUESTIONS}] + [make_student(i) for i in range(1, STUDENT_COUNT + 1)]
     data = {"SAMPLE_COURSE": {"exam1": entries}}
     os.makedirs("data", exist_ok=True)
     with open("data/sample_grades.json", "w", encoding="utf-8") as f:

@@ -2,7 +2,15 @@
     "SAMPLE_COURSE": {
         "exam1": [
             {
-                "MaxScore": 100
+                "MaxScore": 100,
+                "QuestionMax": {
+                    "Question1": 15,
+                    "Question2": 15,
+                    "Question3": 20,
+                    "Question4": 20,
+                    "Question5": 15,
+                    "Question6": 15
+                }
             },
             {
                 "Name": "Student 01",
